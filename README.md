@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0197-rising-temperature](https://github.com/MuskanCodeX/DSA/tree/master/0197-rising-temperature) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/MuskanCodeX/DSA/tree/master/0570-managers-with-at-least-5-direct-reports) |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/MuskanCodeX/DSA/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0596-classes-with-at-least-5-students](https://github.com/MuskanCodeX/DSA/tree/master/0596-classes-with-at-least-5-students) |
 | [1148-article-views-i](https://github.com/MuskanCodeX/DSA/tree/master/1148-article-views-i) |
 | [1280-students-and-examinations](https://github.com/MuskanCodeX/DSA/tree/master/1280-students-and-examinations) |
