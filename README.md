@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0178-rank-scores](https://github.com/MuskanCodeX/DSA/tree/master/0178-rank-scores) |
 | [0197-rising-temperature](https://github.com/MuskanCodeX/DSA/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/MuskanCodeX/DSA/tree/master/0511-game-play-analysis-i) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/MuskanCodeX/DSA/tree/master/0570-managers-with-at-least-5-direct-reports) |
