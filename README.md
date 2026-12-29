@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1757-recyclable-and-low-fat-products](https://github.com/MuskanCodeX/DSA/tree/master/1757-recyclable-and-low-fat-products) |
 | [1789-primary-department-for-each-employee](https://github.com/MuskanCodeX/DSA/tree/master/1789-primary-department-for-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/MuskanCodeX/DSA/tree/master/1873-calculate-special-bonus) |
+| [3570-find-books-with-no-available-copies](https://github.com/MuskanCodeX/DSA/tree/master/3570-find-books-with-no-available-copies) |
 ## Array
 |  |
 | ------- |
